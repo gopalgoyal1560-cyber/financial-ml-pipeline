@@ -786,3 +786,14 @@
 2026-11-28 04:00:18,264 - __main__ - INFO - Saved latest row | file : data/processed/daily_latest.csv | date : 2026-11-27
 2026-11-28 04:00:18,265 - __main__ - INFO - Daily pipeline completed successfully | final_length : 251 | missing_values : 272
 2026-11-28 04:06:01,330 - __main__ - INFO - Prediction request SUCCESS | url : https://financial-ml-pipeline-up86.onrender.com/Post_values | prediction : {'predictions': [-0.00197602916923001]}
+2026-12-01 10:59:08,078 - __main__ - INFO - Fetched IBM ohlcv data | 251 rows and 7 columns
+2026-12-01 10:59:09,087 - __main__ - INFO - DataFrame schema validation PASSED (unchanged) | name : ibm_ohlcv
+2026-12-01 10:59:09,694 - __main__ - INFO - Loaded Raw Response | file : data/raw_response/31-08-26_Treasury.json
+2026-12-01 10:59:09,725 - __main__ - INFO - Schema validation PASSED (unchanged) | source : Treasury
+2026-12-01 10:59:11,300 - __main__ - INFO - Loaded Raw Response | file : data/raw_response/31-08-26_WTI.json
+2026-12-01 10:59:11,325 - __main__ - INFO - Schema validation PASSED (unchanged) | source : WTI
+2026-12-01 10:59:12,813 - __main__ - INFO - Loaded Raw Response | file : data/raw_response/31-08-26_Gold_history.json
+2026-12-01 10:59:12,827 - __main__ - INFO - Schema validation PASSED (unchanged) | source : Gold_history
+2026-12-01 10:59:13,865 - __main__ - INFO - Imputed merged dataset with ffill() | missing before : 278 | missing after : 272
+2026-12-01 10:59:13,866 - __main__ - INFO - Saved latest row | file : data/processed/daily_latest.csv | date : 2026-11-30
+2026-12-01 10:59:13,867 - __main__ - INFO - Daily pipeline completed successfully | final_length : 251 | missing_values : 272
