@@ -1060,3 +1060,4 @@
 2026-12-31 02:51:16,806 - __main__ - INFO - Imputed merged dataset with ffill() | missing before : 276 | missing after : 272
 2026-12-31 02:51:16,808 - __main__ - INFO - Saved latest row | file : data/processed/daily_latest.csv | date : 2026-12-30
 2026-12-31 02:51:16,808 - __main__ - INFO - Daily pipeline completed successfully | final_length : 251 | missing_values : 272
+2026-12-31 02:56:52,916 - __main__ - INFO - Prediction request SUCCESS | url : https://financial-ml-pipeline-up86.onrender.com/Post_values | prediction : {'predictions': [-0.0025244493803794283]}
